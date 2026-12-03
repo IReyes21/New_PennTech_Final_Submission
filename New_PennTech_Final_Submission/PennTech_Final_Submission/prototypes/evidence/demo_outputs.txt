@@ -1,0 +1,23 @@
+IMPERATIVE PROTOTYPE
+total_value    8,134.40
+total_cost     7,000.00
+total_gain     1,134.40
+net_worth     13,134.40
+losing: AMD
+best  : SOFI
+SMA(3) of 10,11,12,14: 12.33
+FUNCTIONAL PROTOTYPE
+net worth : 13134.4
+total gain: 1134.4
+losers    : ('AMD',)
+ranked    : ('SOFI', 'AAPL', 'MSFT', 'AMD')
+1000 at 7% for 3 years: 1225.04
+DECLARATIVE PROTOTYPE (SQL in SQLite)
+totals     [(8134.4, 7000.0, 1134.4)]
+losers     [('AMD',)]
+ranked     [('SOFI', 632.0), ('AAPL', 554.2), ('MSFT', 100.0), ('AMD', -151.8)]
+allocation [('AAPL', 31.4), ('MSFT', 25.8), ('SOFI', 22.5), ('AMD', 20.3)]
+OBJECT-ORIENTED PROTOTYPE (Java)
+net worth   13,134.40
+total gain   1,134.40
+losing: [AMD]

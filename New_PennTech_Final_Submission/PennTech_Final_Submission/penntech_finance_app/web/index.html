@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PennTech Finance</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand"><div class="logo">P</div><div><b>PennTech</b><small>Finance</small></div></div>
+    <nav id="nav" aria-label="Main">
+      <button data-view="overview" class="active">Overview</button>
+      <button data-view="research">Stock research</button>
+      <button data-view="portfolio">Portfolio &amp; trading</button>
+      <button data-view="ideas">Idea finder</button>
+      <button data-view="console">Analyst console</button>
+      <button data-view="analyst">AI analyst</button>
+      <button data-view="agents">DSL builder</button>
+    </nav>
+    <div class="side-foot">
+      <div id="status"><span class="dot"></span>Checking system...</div>
+      <div>Human expertise + AI for investors, traders and institutions.</div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <div class="search">
+        <input id="q" placeholder="Search any ticker or company (AAPL, Tesla, SPY...)" autocomplete="off"
+               aria-label="Search stocks" maxlength="40">
+        <div id="suggest" class="suggest" hidden></div>
+      </div>
+      <div class="owner">__OWNER__ &middot; paper account</div>
+    </header>
+
+    <main>
+      <!-- OVERVIEW -->
+      <section id="view-overview" class="view">
+        <div class="hero">
+          <div class="hero-text">
+            <div class="eyebrow">Human expertise + AI</div>
+            <h1>Smarter research for investors, traders and institutions</h1>
+            <p>Search any ticker, read the chart, get an explained analysis, and practice trading with a paper account. Four programming paradigms work together behind every answer.</p>
+            <div class="hero-actions">
+              <button class="btn" data-go="research" data-focus="q">Research a stock</button>
+              <button class="btn ghost" data-go="ideas">Find trade ideas</button>
+              <button class="btn ghost" data-go="analyst" data-focus="an-in">Ask the AI analyst</button>
+            </div>
+          </div>
+          <svg class="hero-art" viewBox="0 0 420 220" role="img" aria-label="Illustration of a rising price chart with candlesticks">
+            <defs>
+              <linearGradient id="ha-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f8cff" stop-opacity=".45"/><stop offset="1" stop-color="#4f8cff" stop-opacity="0"/></linearGradient>
+              <linearGradient id="ha-line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7aa7ff"/><stop offset="1" stop-color="#b58cff"/></linearGradient>
+            </defs>
+            <g stroke="#24324f" stroke-width="1"><line x1="0" y1="50" x2="420" y2="50"/><line x1="0" y1="100" x2="420" y2="100"/><line x1="0" y1="150" x2="420" y2="150"/><line x1="0" y1="200" x2="420" y2="200"/></g>
+            <path d="M0 175 L45 160 L90 168 L135 128 L180 138 L225 100 L270 112 L315 66 L360 78 L420 30 L420 220 L0 220 Z" fill="url(#ha-fill)"/>
+            <path d="M0 175 L45 160 L90 168 L135 128 L180 138 L225 100 L270 112 L315 66 L360 78 L420 30" fill="none" stroke="url(#ha-line)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+            <g stroke-width="2" stroke-linecap="round">
+              <g stroke="#35d39a" fill="#35d39a"><line x1="60" y1="140" x2="60" y2="190"/><rect x="54" y="152" width="12" height="26" rx="2"/>
+                <line x1="150" y1="104" x2="150" y2="150"/><rect x="144" y="114" width="12" height="24" rx="2"/>
+                <line x1="240" y1="78" x2="240" y2="124"/><rect x="234" y="88" width="12" height="24" rx="2"/>
+                <line x1="330" y1="46" x2="330" y2="92"/><rect x="324" y="56" width="12" height="24" rx="2"/></g>
+              <g stroke="#ff6b78" fill="#ff6b78"><line x1="105" y1="136" x2="105" y2="186"/><rect x="99" y="146" width="12" height="28" rx="2"/>
+                <line x1="195" y1="112" x2="195" y2="158"/><rect x="189" y="122" width="12" height="22" rx="2"/>
+                <line x1="285" y1="90" x2="285" y2="132"/><rect x="279" y="98" width="12" height="22" rx="2"/></g>
+            </g>
+            <circle cx="420" cy="30" r="5" fill="#b58cff"/>
+          </svg>
+        </div>
+
+        <div class="kpis" id="kpis"></div>
+
+        <div class="two">
+          <div class="card">
+            <h2>Watchlist <span class="tag">SQL</span></h2>
+            <div class="sub">Saved in the database. Click a row to open its chart.</div>
+            <div class="scroll"><table>
+              <thead><tr><th>Symbol</th><th>Price</th><th>Day</th><th>30 days</th><th>Trend</th><th></th></tr></thead>
+              <tbody id="watch-body"><tr><td colspan="6" class="sub">Loading...</td></tr></tbody>
+            </table></div>
+          </div>
+          <div class="card">
+            <h2>Allocation <span class="tag">Java</span></h2>
+            <div class="sub">Share of net worth</div>
+            <div id="donut" class="donut-wrap"></div>
+            <div id="alloc"></div>
+          </div>
+        </div>
+
+        <div class="three">
+          <div class="card"><h2>Top gainers <span class="tag">30 days</span></h2><div class="sub">Best watchlist performers</div><div id="movers-up"></div></div>
+          <div class="card"><h2>Laggards <span class="tag">30 days</span></h2><div class="sub">Weakest watchlist performers</div><div id="movers-down"></div></div>
+          <div class="card"><h2>Performance <span class="tag">30 days</span></h2><div class="sub">Return of each watchlist stock</div><div id="perf"></div></div>
+        </div>
+
+        <h2 class="section-title">How it works</h2>
+        <div class="paradigms">
+          <div class="pcard"><div class="pico" style="--c:var(--accent)">Py</div><b>Imperative &middot; Python</b><p>Fetches prices and computes moving averages, RSI and drawdown step by step. Runs the web server.</p></div>
+          <div class="pcard"><div class="pico" style="--c:var(--amber)">Jv</div><b>Object-oriented &middot; Java</b><p>Models every stock and your portfolio as objects to calculate net worth, cost basis and profit.</p></div>
+          <div class="pcard"><div class="pico" style="--c:var(--up)">SQL</div><b>Declarative &middot; SQL</b><p>The ledger, watchlist and stock screener. You say what you want, the database finds it.</p></div>
+          <div class="pcard"><div class="pico" style="--c:var(--violet)">Rkt</div><b>Functional &middot; Racket</b><p>A small finance language that answers questions like <code>(return 30)</code> with pure functions.</p></div>
+        </div>
+      </section>
+
+      <!-- RESEARCH -->
+      <section id="view-research" class="view" hidden>
+        <div id="r-empty" class="card empty">
+          <h2>Research any stock</h2>
+          Type a ticker or company name in the search bar to see its price chart, indicators and AI analysis.
+        </div>
+        <div id="r-body" hidden>
+          <div class="r-head">
+            <div><h1 id="r-symbol"></h1><div class="sub" id="r-sub"></div></div>
+            <div><div class="price" id="r-price"></div><div id="r-change"></div></div>
+            <div class="grow"></div>
+            <button id="r-watch" class="btn ghost">+ Add to watchlist</button>
+          </div>
+          <div id="r-error" class="card" hidden></div>
+          <div class="grid2" id="r-grid">
+            <div class="card">
+              <div class="chart-bar">
+                <div class="seg" id="ranges"></div>
+                <div class="toggles">
+                  <label><input type="checkbox" id="t-sma20" checked> <span style="color:var(--amber)">SMA 20</span></label>
+                  <label><input type="checkbox" id="t-sma50" checked> <span style="color:var(--violet)">SMA 50</span></label>
+                  <label><input type="checkbox" id="t-vol" checked> Volume</label>
+                </div>
+              </div>
+              <div class="chart-wrap"><svg id="chart" role="img" aria-label="Price chart"></svg><div id="tip" class="tip" hidden></div></div>
+              <div class="stats" id="stats"></div>
+              <div class="note" id="chart-note"></div>
+            </div>
+            <div class="col">
+              <div class="card" id="ticket">
+                <h2>Paper trade <span class="tag">SQL</span></h2>
+                <div class="sub" id="ticket-info"></div>
+                <div class="row" style="margin-top:12px">
+                  <label class="field">Action
+                    <select id="t-side"><option value="BUY">Buy</option><option value="SELL">Sell</option></select></label>
+                  <label class="field" style="width:100px">Shares
+                    <input id="t-shares" type="number" min="1" step="1" value="1"></label>
+                </div>
+                <div class="note" id="t-est"></div>
+                <button class="btn" id="t-go" style="margin-top:12px;width:100%">Place paper order</button>
+                <div class="note">Simulated at the latest delayed price. No real money moves.</div>
+              </div>
+              <div class="card" id="analyst">
+                <h2>AI analyst <span class="tag">Logic rules</span></h2>
+                <div class="chips" id="signals"></div>
+                <div id="summary" class="sub"></div>
+                <div id="ai"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PORTFOLIO -->
+      <section id="view-portfolio" class="view" hidden>
+        <div class="card">
+          <div class="row" style="justify-content:space-between;align-items:center">
+            <div><h2>Positions <span class="tag">Java</span></h2>
+              <div class="sub" id="p-sub"></div></div>
+            <button class="btn ghost" id="demo-btn" hidden>Load demo portfolio</button>
+          </div>
+          <div class="scroll"><table>
+            <thead><tr><th>Symbol</th><th>Shares</th><th>Avg cost</th><th>Price</th><th>Value</th>
+              <th>P/L</th><th>P/L %</th><th>Weight</th></tr></thead>
+            <tbody id="pos-body"></tbody>
+          </table></div>
+        </div>
+        <div class="card">
+          <h2>Trade history <span class="tag">SQL</span></h2>
+          <div class="sub">Every order is a row in the database ledger.</div>
+          <div class="scroll"><table>
+            <thead><tr><th>Time (UTC)</th><th>Symbol</th><th>Side</th><th>Shares</th><th>Price</th><th>Total</th></tr></thead>
+            <tbody id="trade-body"></tbody>
+          </table></div>
+        </div>
+        <div class="card">
+          <h2>Ledger summary <span class="tag">SQL</span></h2>
+          <div class="sub">Computed by a SQL view over the trade ledger (sql/ledger_summary.sql).</div>
+          <div class="scroll"><table>
+            <thead><tr><th>Symbol</th><th>Net shares</th><th>Orders</th><th>Bought</th><th>Sold</th></tr></thead>
+            <tbody id="activity-body"></tbody>
+          </table></div>
+        </div>
+      </section>
+
+      <!-- IDEA FINDER -->
+      <section id="view-ideas" class="view" hidden>
+        <div class="card">
+          <h2>Idea finder</h2>
+          <div class="sub">Screens the stocks on your watchlist with the limits below, checks each one's trend, skips anything you already own, builds a what-if portfolio and projects it. If nothing passes, it tells you why each stock was left out. Add stocks to your watchlist from any stock's page.</div>
+          <div class="row" style="margin-top:12px">
+            <label class="field">Budget ($)<input id="budget" type="number" step="any" value="5000" style="width:110px"></label>
+            <label class="field">Price under ($)<input id="price_max" type="number" step="any" value="600" style="width:110px"></label>
+            <label class="field">30-day return over (%)<input id="return_min" type="number" step="any" value="0" style="width:130px"></label>
+            <label class="field">Volume over (M)<input id="volume_min" type="number" step="any" value="1" style="width:110px"></label>
+            <button class="btn" id="wf-go">Find ideas</button>
+          </div>
+        </div>
+        <div id="wf-out"></div>
+      </section>
+
+      <!-- CONSOLE -->
+      <!-- AI ANALYST (chat) -->
+      <section id="view-analyst" class="view" hidden>
+        <div class="analyst-grid">
+          <div class="card chat-card">
+            <h2>AI analyst <span class="tag" id="an-engine">ask anything</span></h2>
+            <div class="sub">Ask any question about your portfolio or any stock, in your own words. The analyst reads your paper portfolio, your watchlist and live prices, then answers using those numbers.</div>
+            <div id="an-log" class="chat-log" aria-live="polite">
+              <div class="msg bot"><div class="bubble">Hi! I can see your paper portfolio and live prices. Ask me how you are doing, how a stock looks, whether you are too concentrated, or what happens if you buy something.</div></div>
+            </div>
+            <div class="row chat-input">
+              <label class="field grow">Your question
+                <input id="an-in" maxlength="500" placeholder="e.g. How is my portfolio doing? or What do you think of NVDA?" autocomplete="off"></label>
+              <button class="btn" id="an-go">Ask</button>
+              <button class="btn ghost" id="an-clear" title="Start a new conversation">Clear</button>
+            </div>
+          </div>
+          <div class="card">
+            <h2>Try asking</h2>
+            <div class="sub">Portfolio</div>
+            <div class="chips">
+              <button class="chip btn-chip" data-an-example="How is my portfolio doing?">How am I doing?</button>
+              <button class="chip btn-chip" data-an-example="Which of my stocks is doing best and worst?">Best and worst</button>
+              <button class="chip btn-chip" data-an-example="Am I too concentrated in one stock?">Concentration</button>
+              <button class="chip btn-chip" data-an-example="How much cash do I have?">Cash</button>
+              <button class="chip btn-chip" data-an-example="Show my recent trades">Recent trades</button>
+            </div>
+            <div class="sub">Stocks</div>
+            <div class="chips">
+              <button class="chip btn-chip" data-an-example="What do you think of NVDA?">One stock</button>
+              <button class="chip btn-chip" data-an-example="Compare AAPL and MSFT">Compare two</button>
+              <button class="chip btn-chip" data-an-example="What happens if I buy 10 shares of TSLA?">What-if buy</button>
+              <button class="chip btn-chip" data-an-example="Any ideas from my watchlist?">Watchlist ideas</button>
+            </div>
+            <div class="sub">Learn</div>
+            <div class="chips">
+              <button class="chip btn-chip" data-an-example="What is RSI?">What is RSI?</button>
+              <button class="chip btn-chip" data-an-example="What is diversification?">Diversification</button>
+              <button class="chip btn-chip" data-an-example="What is volatility?">Volatility</button>
+            </div>
+            <div class="note">Without an API key the built-in analyst answers from your data using fixed rules. With ANTHROPIC_API_KEY set, Claude answers from the same data. Answers are educational, not investment advice, and orders are never placed from the chat.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DSL BUILDER (AI agent) -->
+      <section id="view-agents" class="view" hidden>
+        <div class="agents-grid single">
+          <div class="card">
+            <h2>DSL Racket Builder <span class="tag">AI agent</span></h2>
+            <div class="sub">Describe what you want in plain English. The agent writes a finance DSL program, checks it, and you run it with the Racket engine.</div>
+            <div class="chips">
+              <button class="chip btn-chip" data-agent-example="What is the price of AAPL?">Price</button>
+              <button class="chip btn-chip" data-agent-example="How many Tesla shares do I own and what is the 30 day return?">Position + return</button>
+              <button class="chip btn-chip" data-agent-example="Profit on $2000 at 12%">Profit</button>
+            </div>
+            <div class="row" style="margin-top:8px">
+              <label class="field grow">Your request
+                <input id="db-in" maxlength="500" placeholder="e.g. What is the price of NVDA?"></label>
+              <button class="btn" id="db-go">Build</button>
+            </div>
+            <div id="db-out" hidden>
+              <div class="sub" style="margin-top:14px">Generated program <span id="db-source" class="tag"></span></div>
+              <pre class="out" id="db-code"></pre>
+              <div id="db-steps" class="steps"></div>
+              <div class="note" id="db-notes"></div>
+              <button class="btn" id="db-run" style="margin-top:10px">Run in Analyst console</button>
+            </div>
+          </div>
+        </div>
+        <div class="note" style="margin-top:12px">Without an API key the builder uses built-in rules. With ANTHROPIC_API_KEY set, Claude writes the program, and every DSL program is still checked before it is shown. Educational only.</div>
+      </section>
+
+      <section id="view-console" class="view" hidden>
+        <div class="card">
+          <h2>Analyst console <span class="tag">Racket DSL_1</span></h2>
+          <div class="sub">A small calculator for quick answers about any stock. Pick a stock, then ask for its price, how many shares you hold, its 30-day return, or what an amount would grow to at a percentage. Click an example to try it.</div>
+          <textarea id="dsl-in" rows="6" maxlength="1000" style="margin-top:12px">(stock "AAPL")
+(price)
+(position)
+(return 30)
+(profit 1000 15%)</textarea>
+          <div class="row" style="margin-top:10px">
+            <button class="btn" id="dsl-go">Run</button>
+            <button class="btn ghost tiny" data-example='(stock "TSLA")&#10;(price)&#10;(return 30)'>Example: price and return</button>
+            <button class="btn ghost tiny" data-example='(stock "AAPL")&#10;(position)'>Example: my position</button>
+            <button class="btn ghost tiny" data-example='(profit 5000 8%)'>Example: what-if growth</button>
+          </div>
+          <pre class="out" id="dsl-out"></pre>
+          <div class="note" id="dsl-engine"></div>
+          <div class="note help">Expressions: <code>(stock "AAPL")</code> <code>(price)</code> <code>(position)</code>
+            <code>(return 30)</code> <code>(profit 1000 15%)</code></div>
+        </div>
+        <div class="card" style="margin-top:16px">
+          <h2>Screening rules <span class="tag">Racket DSL_2</span></h2>
+          <div class="sub">Write your own stock-screening rules and apply them to your watchlist with live data. Each stock has a price, a 30-day return (%) and an RSI. Use <code>explain</code> to see why a stock passed or failed.</div>
+          <textarea id="rules-in" rows="6" maxlength="1000" style="margin-top:12px">(rule "cheap-momentum" (and (price-under 300) (return-over 10)))
+(screen "cheap-momentum")
+(explain "AAPL" "cheap-momentum")</textarea>
+          <div class="row" style="margin-top:10px">
+            <button class="btn" id="rules-go">Run rules</button>
+            <button class="btn ghost tiny" data-rules-example='(rule "strong" (return-over 15))&#10;(screen "strong")'>Example: strong 30-day return</button>
+            <button class="btn ghost tiny" data-rules-example='(rule "calm" (and (rsi-over 40) (rsi-under 60)))&#10;(screen "calm")'>Example: neutral RSI</button>
+            <button class="btn ghost tiny" data-rules-example='(rule "avoid" (not (return-over 0)))&#10;(screen "avoid")'>Example: losing stocks</button>
+          </div>
+          <pre class="out" id="rules-out"></pre>
+          <div class="note" id="rules-engine"></div>
+          <div class="note help">Conditions: <code>(price-under N)</code> <code>(price-over N)</code> <code>(return-under N)</code> <code>(return-over N)</code> <code>(rsi-under N)</code> <code>(rsi-over N)</code> <code>(and ...)</code> <code>(or ...)</code> <code>(not ...)</code><br>Forms: <code>(rule "name" CONDITION)</code> <code>(rules)</code> <code>(screen "name")</code> <code>(explain "AAPL" "name")</code></div>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+<div id="toast" class="toast" hidden></div>
+
+<script src="/static/app.js" defer></script>
+</body>
+</html>

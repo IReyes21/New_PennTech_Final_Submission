@@ -1,0 +1,4 @@
+Flask>=3.1
+yfinance>=0.2.50
+pandas
+gunicorn>=22

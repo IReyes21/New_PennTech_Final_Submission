@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="18a52e70-cffb-4a7d-bca6-825c7fc44544" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.6868840685809303" />
+      <entry key="MS500" value="2.6127547592312963" />
+      <entry key="S2" value="2.8951117800567356" />
+      <entry key="S5" value="2.9574136064506336" />
+      <entry key="S10" value="2.9962347170488624" />
+      <entry key="S30" value="4.1111851296621555" />
+      <entry key="S60" value="6.521496712438744" />
+      <entry key="M2" value="9.43183771468986" />
+      <entry key="M5" value="12.32518969252827" />
+      <entry key="M10" value="13.573433123716995" />
+      <entry key="M15" value="14.027882616110546" />
+      <entry key="M30" value="14.503070259619097" />
+      <entry key="H1" value="14.748752649275254" />
+      <entry key="H2" value="14.87367243718121" />
+      <entry key="H4" value="14.936659201998152" />
+      <entry key="D1" value="14.989418525491043" />
+      <entry key="W1" value="14.998487755335773" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="5.030922034191816E-72" />
+      <entry key="S2" value="1.4976553999984845E-18" />
+      <entry key="S5" value="7.415915262024521E-8" />
+      <entry key="S10" value="2.723217813915097E-4" />
+      <entry key="S30" value="0.0648177761232193" />
+      <entry key="S60" value="0.25459335443648035" />
+      <entry key="M2" value="0.5045724471634181" />
+      <entry key="M5" value="0.7606229282161805" />
+      <entry key="M10" value="0.8721369893635867" />
+      <entry key="M15" value="0.9128297888826179" />
+      <entry key="M30" value="0.955421262523824" />
+      <entry key="H1" value="0.977456527178485" />
+      <entry key="H2" value="0.9886640112689876" />
+      <entry key="H4" value="0.9943158508587635" />
+      <entry key="D1" value="0.9990503902655384" />
+      <entry key="W1" value="0.9998642862243152" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.571292379862818" />
+      <entry key="MS500" value="2.576679441621744" />
+      <entry key="S2" value="2.885089198775966" />
+      <entry key="S5" value="2.953315653146865" />
+      <entry key="S10" value="2.994369313826034" />
+      <entry key="S30" value="4.1701166366530575" />
+      <entry key="S60" value="6.765545120592195" />
+      <entry key="M2" value="9.926106808501444" />
+      <entry key="M5" value="13.07962204907767" />
+      <entry key="M10" value="14.442023239632125" />
+      <entry key="M15" value="14.938237874531481" />
+      <entry key="M30" value="15.457196693800173" />
+      <entry key="H1" value="15.725546867070614" />
+      <entry key="H2" value="15.862001505186289" />
+      <entry key="H4" value="15.930806625876162" />
+      <entry key="D1" value="15.988440711204166" />
+      <entry key="W1" value="15.998348009062468" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MpyPzCYcw4p69UADbDUuMdDk49" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.penntech_finance.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/reyes/Downloads/New_PennTech_Final_Submission",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="penntech_finance" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="PennTech_Final_Submission (1)" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/PennTech_Final_Submission/penntech_finance_app" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/PennTech_Final_Submission/penntech_finance_app/penntech_finance.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-PY-262.12573.60" />
+        <option value="bundled-python-sdk-9f075b01ec1b-5c0e4880bfa8-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.12573.60" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="18a52e70-cffb-4a7d-bca6-825c7fc44544" name="Changes" comment="" />
+      <created>1796061783304</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796061783304</updated>
+      <workItem from="1796061784316" duration="169000" />
+      <workItem from="1796062155576" duration="120000" />
+      <workItem from="1796062290031" duration="189000" />
+      <workItem from="1796062491254" duration="32000" />
+      <workItem from="1796062615886" duration="640000" />
+      <workItem from="1796302029241" duration="1101000" />
+      <workItem from="1796304396019" duration="35000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/PennTech_Final_Submission__1_$penntech_finance.coverage" NAME="penntech_finance Coverage Results" MODIFIED="1796061827958" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/PennTech_Final_Submission/penntech_finance_app" />
+  </component>
+</project>

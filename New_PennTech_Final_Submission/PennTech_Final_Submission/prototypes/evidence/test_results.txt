@@ -1,0 +1,46 @@
+=== 1_imperative ===
+test_empty_portfolio (test_imperative.ImperativeTests.test_empty_portfolio) ... ok
+test_losing_and_best (test_imperative.ImperativeTests.test_losing_and_best) ... ok
+test_moving_average (test_imperative.ImperativeTests.test_moving_average) ... ok
+test_moving_average_needs_enough_data (test_imperative.ImperativeTests.test_moving_average_needs_enough_data) ... ok
+test_totals (test_imperative.ImperativeTests.test_totals) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK
+=== 3_functional ===
+test_data_is_immutable (test_functional.FunctionalTests.test_data_is_immutable) ... ok
+test_filters_are_functions_returned_by_a_function (test_functional.FunctionalTests.test_filters_are_functions_returned_by_a_function) ... ok
+test_functions_are_pure (test_functional.FunctionalTests.test_functions_are_pure) ... ok
+test_ranking_returns_new_data (test_functional.FunctionalTests.test_ranking_returns_new_data) ... ok
+test_recursion (test_functional.FunctionalTests.test_recursion) ... ok
+test_totals_use_reduce (test_functional.FunctionalTests.test_totals_use_reduce) ... ok
+test_with_price_does_not_mutate (test_functional.FunctionalTests.test_with_price_does_not_mutate) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
+=== 4_declarative ===
+test_all_named_queries_exist (test_declarative.DeclarativeTests.test_all_named_queries_exist) ... ok
+test_allocation_adds_to_100 (test_declarative.DeclarativeTests.test_allocation_adds_to_100) ... ok
+test_database_rejects_bad_data (test_declarative.DeclarativeTests.test_database_rejects_bad_data) ... ok
+test_losers (test_declarative.DeclarativeTests.test_losers) ... ok
+test_ranked (test_declarative.DeclarativeTests.test_ranked) ... ok
+test_totals (test_declarative.DeclarativeTests.test_totals) ... ok
+test_view_updates_when_data_changes (test_declarative.DeclarativeTests.test_view_updates_when_data_changes) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.004s
+
+OK
+=== 2_object_oriented ===
+PASS net worth includes cash
+PASS total gain ignores cash
+PASS losers lists only AMD
+PASS updatePrice changes value
+PASS polymorphism: Asset reference uses StockHolding value
+PASS constructor rejects zero shares (encapsulation)
+PASS asset list cannot be changed from outside
+ALL PASSED
